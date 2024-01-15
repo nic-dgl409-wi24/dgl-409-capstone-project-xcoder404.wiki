@@ -4,7 +4,7 @@
 
 My background in project management, with a focus on technology, has provided me with the necessary skills to successfully create a **commercial website**. Additionally, my experience working with different programming languages **(HTML, CSS, JS, React, Bootstrap, Tailwind, Java, MongoDB, Python basics, and Node.js)** has prepared me to navigate complex relationships and ensure project success.
 
-### 2. What unique strengths and skills to you bring to the job
+### 2. What unique strengths and skills to you bring to the job?
 
 I have strong problem-solving skills, which I believe make me an asset to any team. Additionally, I am highly organized and have the ability to work as a full-stack developer, ensuring that projects are completed on time.
 
