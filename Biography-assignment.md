@@ -3,7 +3,7 @@
 Hello, everyone! I'm Meet Patel, and right now, I'm studying web development. I'm learning about how to make a fully functional websites at North Island College. I really enjoy working with different programming languages such as, HTML, CSS, JS, ReactJs, nodeJs, Tailwind, Bootstrap, and Java. I am also learning how to create websites that people can use easily. I'm happy to be here and share what I'm learning.
 
 # Education Background
-[Toggl_Track_summary_report_2024-01-15_2024-01-21.pdf](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-xcoder404/files/13982374/Toggl_Track_summary_report_2024-01-15_2024-01-21.pdf)
+
 
 I have completed my bachelor's in computer engineering, and right now I am pursuing web development at North Island College. In my web development studies, courses like "Introduction to javascript" and "Database Management provided a core concept of how a combination of front-end and back-end works. Notable projects, including a personal portfolio and e-commerce site, represent my practical skills in both fonrt-end and back-end technologies. These experiences enhanced my problem-solving abilities. Eager to take on more challenges and refine my skills further, I lok forward to advancing in this dynamic field.
 
