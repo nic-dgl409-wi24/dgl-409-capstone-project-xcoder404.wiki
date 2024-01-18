@@ -4,6 +4,7 @@ Hello, everyone! I'm Meet Patel, and right now, I'm studying web development. I'
 
 # Education Background
 
+
 I have completed my bachelor's in computer engineering, and right now I am pursuing web development at North Island College. In my web development studies, courses like "Introduction to javascript" and "Database Management provided a core concept of how a combination of front-end and back-end works. Notable projects, including a personal portfolio and e-commerce site, represent my practical skills in both fonrt-end and back-end technologies. These experiences enhanced my problem-solving abilities. Eager to take on more challenges and refine my skills further, I lok forward to advancing in this dynamic field.
 
 # Technical Skills
