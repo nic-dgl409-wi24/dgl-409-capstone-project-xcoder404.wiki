@@ -28,3 +28,4 @@ I've decided to combine my passion of web programming with the aim of building
 My project's main goal is to offer a customized purchasing experience. The responsive design that adjusts to users' devices makes it simple and delightful for them to browse the products. Using JavaScript, I intend to include interactive components that will enable dynamic product presentations, logical filtering choices, and a seamless checkout experience.
 
 This capstone project highlights my web development path by merging my desire to improve the online purchasing experience with my technical expertise. It takes more than simply coding to create a digital environment where people feel safe, respected, and involved.
+
