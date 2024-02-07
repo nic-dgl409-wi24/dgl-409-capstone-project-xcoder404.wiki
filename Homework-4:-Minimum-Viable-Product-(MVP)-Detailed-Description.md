@@ -63,7 +63,10 @@
 
 # 5. Data Model:
 
+![ERD](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-xcoder404/assets/68740576/10b164cd-b6aa-4e8e-bac6-e94a1ab06f36)
+
 **Entities:** User, Rental Station, E-scooter, Rental Booking
+
 
 **Relationships:**
   - User to Rental Booking (One-to-Many)
