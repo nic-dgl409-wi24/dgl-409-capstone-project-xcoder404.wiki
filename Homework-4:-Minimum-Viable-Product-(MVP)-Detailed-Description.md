@@ -32,6 +32,7 @@
 - Should-have:
   - Rental history and payment tracking
   - Integration with payment gateways
+  - Provide transportation options
 - Could-have:
   - Advanced user profile customization
   - Loyalty program for frequent users
