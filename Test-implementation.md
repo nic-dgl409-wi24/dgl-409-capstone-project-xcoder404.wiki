@@ -81,3 +81,57 @@ User Profile Testing Script:
 ```
 
 By preparing these testing materials and scripts, you'll be ready to conduct thorough testing of each feature in your eScooter rental service website. These materials will help ensure that the functionality works as intended and provide a structured approach to identifying and resolving any issues that may arise during testing.
+
+
+
+## Testing tasks which will going to perform by my classmates
+
+Other people can perform various types of testing on your urbanGlide website to ensure its functionality, usability, security, and performance. Some of the key types of testing that others can conduct include:
+
+1. **User Testing:** Users can perform usability testing to evaluate the ease of use and overall user experience of the website. They can provide feedback on navigation, functionality, content organization, and any difficulties encountered while using the website.
+
+2. **Functional Testing:** Testers can conduct functional testing to verify that all features and functionalities of the website work as expected. This includes testing user registration, login, browsing eScooters, booking rentals, managing profiles, and processing payments.
+
+3. **Visual Design Testing:** Designers and users can evaluate the visual design elements of the website, including typography, color schemes, imagery, and layout consistency. They can ensure that the design aligns with the brand identity and effectively communicates the website's purpose.
+
+4. **Performance Testing:** Testers can assess the website's performance metrics, such as page load speed, responsiveness, and browser compatibility. They can test the website on different devices and browsers to ensure optimal performance for all users.
+
+5. **Security Testing:** Security experts can perform security testing to identify vulnerabilities and weaknesses in the website's security measures. They can test for common security threats such as SQL injection, cross-site scripting (XSS), and authentication bypass.
+
+6. **Accessibility Testing:** Testers can evaluate the website's accessibility features to ensure inclusivity for users with disabilities. They can test screen reader compatibility, keyboard navigation, color contrast, and other accessibility standards to comply with accessibility guidelines such as WCAG (Web Content Accessibility Guidelines).
+
+7. **Cross-Browser and Cross-Device Testing:** Testers can verify that the website functions correctly across different browsers (e.g., Chrome, Firefox, Safari, Edge) and devices (e.g., desktops, smartphones, tablets). They can identify and resolve any compatibility issues to ensure a consistent user experience across platforms.
+
+By involving others in testing your urbanGlide website, you can gather valuable feedback and insights to improve its functionality, usability, security, and performance, ultimately enhancing the overall user experience.
+
+## Testing tasks which I will perform for my website
+
+Of course! Here's a simplified version of the testing tasks you can perform on your own for your urbanGlide website:
+
+1. **Functional Testing:**
+   - Test all the buttons, links, and forms on your website to make sure they work as expected.
+   - Try registering as a new user, logging in, browsing eScooters, booking a rental, and updating your profile to ensure everything functions smoothly.
+
+2. **Visual Testing:**
+   - Take a look at your website's design, including fonts, colors, and images.
+   - Make sure everything looks good and is easy to read and understand.
+
+3. **Performance Testing:**
+   - Open your website on different devices (like your computer, phone, and tablet) to see if it loads quickly and looks good on all of them.
+   - Check that pages load smoothly without any long delays.
+
+4. **Content Testing:**
+   - Read through all the text on your website to check for any typos or errors.
+   - Click on all the links to make sure they go to the right pages.
+
+5. **Error Handling Testing:**
+   - Try entering incorrect information into forms (like a wrong email address or password) to see if the website gives you helpful error messages.
+   - Make sure users know what went wrong and how to fix it if they make a mistake.
+
+6. **Cross-Device Testing:**
+   - Open your website on different web browsers (like Google Chrome, Mozilla Firefox, and Microsoft Edge) to make sure it looks and works the same on all of them.
+
+7. **Localization Testing:**
+   - If your website supports multiple languages, switch between them to ensure everything displays correctly and makes sense in each language.
+
+By performing these simple testing tasks, you can catch any obvious issues or errors on your urbanGlide website and make sure it provides a good experience for users.
