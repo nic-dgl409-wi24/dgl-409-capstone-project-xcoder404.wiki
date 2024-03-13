@@ -45,3 +45,77 @@
 
 10. **Add Name Field:**
     - Suggestion: Include an additional input field for users to provide their name during the signup process to personalize interactions and communications effectively.
+
+## Test Plan
+
+
+ **Testing Phases:**
+   - User Interviews:
+      - Conduct one-on-one interviews with selected participants to gather insights into their experiences, preferences, and pain points.
+      - Use open-ended questions to encourage participants to provide detailed feedback and suggestions.
+
+   - Website Analytics Analysis:
+      - Analyze website analytics data to identify patterns, trends, and anomalies in user behavior.
+      - Focus on metrics such as bounce rates, session durations, conversion rates, and traffic sources.
+
+   - Task-Based Testing:
+      - Design specific tasks for participants to complete on the website, such as registering for an account, searching for a product, or completing a purchase.
+      - Observe participants as they navigate the website and note any issues, errors, or difficulties encountered.
+
+   - Usability Testing:
+      - Create usability test scenarios that simulate real-world user interactions with the website.
+      - Use usability testing tools to record participants' interactions, including mouse movements, clicks, and verbal feedback.
+
+
+## QA Testing
+
+**Objective:** Evaluate UrbanGlide eScooter Renting Service website functionality, usability, and quality.
+
+**Methodology:** Conducted functional, usability, and cross-browser compatibility testing.
+
+**Findings:**
+1. Functional Testing:
+   - Core features worked smoothly.
+   - Identified minor bugs in error handling.
+
+2. Usability Testing:
+   - Users praised intuitive design but faced navigation challenges.
+   - Recommended improvements in site organization.
+
+3. Cross-Browser Compatibility Testing:
+   - Website performed well across major browsers with minor layout discrepancies.
+
+**Recommendations:**
+1. Address bugs in error handling for consistent messaging.
+2. Optimize site structure for improved navigation.
+3. Ensure seamless performance across all supported browsers.
+
+
+## Usability Testing
+
+**Objective:** Assess the usability of UrbanGlide eScooter Renting Service website.
+
+**Methodology:** Conducted usability testing with representative users to evaluate website navigation, clarity of information, and overall user experience.
+
+**Findings:**
+1. Navigation:
+   - Users struggled to locate specific information, especially regarding rental rates and scooter availability.
+   - Some participants found the menu structure confusing, leading to frustration.
+
+2. Information Clarity:
+   - Participants appreciated clear instructions for the booking process.
+   - However, ambiguous error messages during form submission caused confusion.
+
+3. User Experience:
+   - Overall, users found the website visually appealing and responsive.
+   - Technical issues such as slow loading times negatively impacted user experience.
+
+**Recommendations:**
+1. Simplify menu structure for easier navigation.
+2. Provide clear and concise information about rental rates and availability.
+3. Improve error messaging for better user guidance.
+4. Address technical issues to enhance site performance.
+
+
+
+
