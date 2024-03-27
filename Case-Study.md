@@ -33,3 +33,8 @@ The UrbanGlide website redesign project successfully transformed the online pres
 ## User persona
 
 ![tyler](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-xcoder404/assets/68740576/e9652ce9-2dac-4003-b4ad-36c23db39bce)
+
+## Mood board
+![moodBoard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-xcoder404/assets/68740576/aa284b12-6911-419b-97b0-eb6326b8cc7e)
+
+
