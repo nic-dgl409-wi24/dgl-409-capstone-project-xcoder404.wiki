@@ -38,3 +38,24 @@ The UrbanGlide website redesign project successfully transformed the online pres
 ![moodBoard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-xcoder404/assets/68740576/aa284b12-6911-419b-97b0-eb6326b8cc7e)
 
 
+## Wireframes
+
+### Home page
+![Home page (1)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-xcoder404/assets/68740576/6de77bdd-b7c0-46fb-90f0-159faa571e9e)
+
+### About us
+![About us (1)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-xcoder404/assets/68740576/8fb9e0cf-1a96-4cbc-8fba-1c05381722f4)
+
+### Vehicles page
+![vehicles page (1)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-xcoder404/assets/68740576/3a9e23f6-af58-4b22-af02-5a40f1a1e834)
+
+### Blog page
+![Blog page (1)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-xcoder404/assets/68740576/08e27ab7-643d-46b7-9f42-00298156fd92)
+
+### Contact us page
+![Contact Us page (1)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-xcoder404/assets/68740576/e301c68a-6057-4f5c-89f1-508ffa9a4f06)
+
+
+
+
+
