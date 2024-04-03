@@ -186,6 +186,47 @@ The UrbanGlide website redesign project successfully transformed the online pres
 
 
 
+# Features implemented
+
+
+## Browsing scooter and booking
+![browsing](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-xcoder404/assets/68740576/362505b2-57c4-4f77-8a63-98659cdafbd0)
 
 
 
+![booking](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-xcoder404/assets/68740576/95290532-81fa-42b0-8a73-3f1514dc32df)
+
+## User registration
+
+
+![signup](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-xcoder404/assets/68740576/1cbf61ab-8262-485e-aeb5-0c4e0fddf98c)
+
+
+## User profile
+
+![profile](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-xcoder404/assets/68740576/84353fee-5374-4aa7-9509-e7cd747be6eb)
+
+
+## Feedback consideration
+
+**Incorporating Feedback to Improve the Project**
+
+1. **User Interface Enhancements:**
+   - Revamped UI based on user feedback for improved intuitiveness.
+   - Redesigned navigation, buttons, and layout for enhanced usability.
+
+2. **Feature Optimization:**
+   - Prioritized user suggestions to optimize existing features.
+   - Conducted iterative development to fine-tune functionalities.
+
+3. **Content Refinement:**
+   - Conducted content review to ensure clarity and coherence.
+   - Updated messaging to align with project objectives.
+
+4. **Responsive Design Implementation:**
+   - Implemented responsive design for seamless user experience.
+   - Tested and optimized project across various devices.
+
+5. **Continuous Iteration and Testing:**
+   - Adopted iterative approach based on regular feedback.
+   - Prioritized user insights for ongoing improvements.
