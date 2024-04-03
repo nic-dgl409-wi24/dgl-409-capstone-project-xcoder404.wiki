@@ -170,3 +170,4 @@ Addressing mobile responsiveness and usability issues is critical to enhancing u
 2. **Partially Generated Cards:** There are issues with the generation of cards on the website, resulting in incomplete or partially generated content. This inconsistency in card generation diminishes the visual appeal and cohesiveness of the website, potentially confusing users and affecting engagement.
 
 3. **Contact Form Under Progress:** The contact form feature on the website is still under progress, indicating that users may not be able to easily reach out to the website administrators or customer support team for inquiries, feedback, or assistance. This could lead to frustration among users who require assistance or have specific questions about the rental process or services offered.
+
